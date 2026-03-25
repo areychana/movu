@@ -2,7 +2,7 @@
 
 A scalable REST API with JWT authentication, role-based access control and a React frontend.
 
-## Tech tack
+## Tech Stack
 
 - **Backend**: FastAPI, PostgreSQL, SQLAlchemy (async), JWT, bcrypt
 - **Frontend**: React (Vite), React Router
